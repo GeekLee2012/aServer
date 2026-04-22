@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.Label?>
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:id="main_view"
+            fx:controller="xyz.rive.aserver.MainController"
+            stylesheets="@css/main_view.css">
+    <Region styleClass="view_bg_btm"
+            mouseTransparent="true"
+            AnchorPane.topAnchor="0"
+            AnchorPane.bottomAnchor="0"
+            AnchorPane.leftAnchor="20"
+            AnchorPane.rightAnchor="20"/>
+    <Region styleClass="view_bg_mid"
+            mouseTransparent="true"
+            AnchorPane.topAnchor="0"
+            AnchorPane.bottomAnchor="2"
+            AnchorPane.leftAnchor="12"
+            AnchorPane.rightAnchor="12"/>
+    <Region styleClass="view_bg_top"
+            mouseTransparent="true"
+            AnchorPane.topAnchor="0"
+            AnchorPane.bottomAnchor="7"
+            AnchorPane.leftAnchor="0"
+            AnchorPane.rightAnchor="0" />
+
+    <TextField fx:id="host_name"
+               text="localhost"
+               editable="false"
+               AnchorPane.topAnchor="25"
+               AnchorPane.leftAnchor="20"
+               onMouseClicked="#switchHost" />
+    <TextField fx:id="port"
+               text="9090"
+               AnchorPane.topAnchor="63"
+               AnchorPane.leftAnchor="20"/>
+
+    <Region styleClass="cover"
+            AnchorPane.topAnchor="20"
+            AnchorPane.rightAnchor="20" />
+    <Region styleClass="cover_inner"
+            AnchorPane.topAnchor="26"
+            AnchorPane.rightAnchor="26" />
+    <Label styleClass="title"
+           text=">aServer"
+           AnchorPane.topAnchor="26"
+           AnchorPane.leftAnchor="202" />
+    <Label fx:id="status"
+           managed="false"
+           visible="false"
+           AnchorPane.topAnchor="47"
+           AnchorPane.leftAnchor="202" />
+    <Label fx:id="context1"
+           managed="false"
+           visible="false"
+           AnchorPane.topAnchor="47"
+           AnchorPane.leftAnchor="202"
+           onMouseClicked="#copyUrl" />
+    <Label fx:id="context2"
+           managed="false"
+           visible="false"
+           AnchorPane.topAnchor="68"
+           AnchorPane.leftAnchor="202"
+           onMouseClicked="#copyUrl2" />
+
+    <Region fx:id="start_btn"
+            styleClass="btn"
+            AnchorPane.bottomAnchor="27"
+            AnchorPane.leftAnchor="23"
+            onMouseClicked="#startServer" />
+    <Region fx:id="stop_btn"
+            styleClass="btn"
+            AnchorPane.bottomAnchor="27"
+            AnchorPane.leftAnchor="23"
+            managed="false"
+            visible="false"
+            onMouseClicked="#stopServer" />
+    <Region fx:id="mini_btn"
+            styleClass="btn"
+            AnchorPane.bottomAnchor="27"
+            AnchorPane.leftAnchor="53"
+            onMouseClicked="#minimize" />
+    <Region fx:id="quit_btn"
+            styleClass="btn"
+            AnchorPane.bottomAnchor="27"
+            AnchorPane.leftAnchor="86"
+            onMouseClicked="#quitServer" />
+</AnchorPane>

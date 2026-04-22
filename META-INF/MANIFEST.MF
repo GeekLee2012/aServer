@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Implementation-Title: aServer
+Implementation-Version: 1.0.0
+Permissions: sandbox
+JavaFX-Version: 8.0_482
+Class-Path: jackson-annotations-2.21.1.jar jackson-core-2.21.1.jar jackson-databind-2.21.1.jar
+ okhttp-3.12.13.jar
+Created-By: JavaFX Packager
+Implementation-Vendor: RIVE2012
+Main-Class: xyz.rive.aserver.MainApplication

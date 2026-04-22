@@ -1,0 +1,106 @@
+@import url("common.css");
+
+#main_view {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+}
+
+#main_view .view_bg_btm {
+    -fx-background-radius: 3;
+    -fx-background-color: #f1f2f3;
+    -fx-border-width: 0 1 1 1;
+    -fx-border-radius: 3;
+    -fx-border-color: #AABABD;
+}
+
+#main_view .view_bg_mid {
+    -fx-background-radius: 5;
+    -fx-background-color: #d2d4d6;
+    -fx-border-width: 0 1 1 1;
+    -fx-border-radius: 5;
+    -fx-border-color: #AABABD;
+}
+
+#main_view .view_bg_top {
+    -fx-background-radius: 8;
+    -fx-background-color: #eeeeee;
+    -fx-border-width: 2 2 1 2;
+    -fx-border-radius: 8;
+    -fx-border-color: #AABABD;
+}
+
+#main_view #host_name {
+    -fx-cursor: hand;
+}
+
+#main_view .cover {
+    -fx-pref-width: 110;
+    -fx-pref-height: 110;
+    -fx-background-color: #030101;
+    -fx-border-width: 3;
+    -fx-border-color: #AABABD;
+    -fx-border-radius: 10;
+    -fx-background-radius: 11;
+}
+
+#main_view .cover_inner {
+    -fx-pref-width: 98;
+    -fx-pref-height: 98;
+    -fx-background-color: #262626;
+    -fx-border-width: 0;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+#main_view .title {
+    -fx-text-fill: #ffffff;
+}
+
+#main_view #status {
+    -fx-text-fill: #fc605c;
+}
+
+#main_view #context1,
+#main_view #context2 {
+    -fx-cursor: hand;
+}
+
+#main_view .btn {
+    -fx-pref-width: 18;
+    -fx-pref-height: 18;
+    -fx-cursor: hand;
+    -fx-border-width: 2;
+    -fx-border-color: #AABABD;
+    -fx-border-radius: 88;
+    -fx-background-radius: 88;
+}
+
+#main_view .btn:hover {
+    -fx-pref-width: 20;
+    -fx-pref-height: 20;
+    -fx-translate-y: -1;
+}
+
+#main_view #start_btn {
+    -fx-pref-width: 15;
+    -fx-background-color: #34c648;
+    -fx-shape: "M117.037,61.441L36.333,14.846c-2.467-1.424-5.502-1.424-7.972,0c-2.463,1.423-3.982,4.056-3.982,6.903v93.188  c0,2.848,1.522,5.479,3.982,6.9c1.236,0.713,2.61,1.067,3.986,1.067c1.374,0,2.751-0.354,3.983-1.067l80.704-46.594  c2.466-1.422,3.984-4.054,3.984-6.9C121.023,65.497,119.502,62.866,117.037,61.441z";
+}
+
+#main_view #start_btn:hover {
+    -fx-pref-width: 17;
+}
+
+#main_view #stop_btn {
+    -fx-background-color: #666666;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+}
+
+#main_view #mini_btn {
+    -fx-background-color: #fdbc40;
+}
+
+#main_view #quit_btn {
+    -fx-background-color: #fc605c;
+}
